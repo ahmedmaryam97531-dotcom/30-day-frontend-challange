@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration form</title>
+  </head>
+  <body>
+    <h1>Student form</h1>
+    <form action="#" method=post>
+       <p>
+         <fieldset><legend>Student information </legend>
+       <p> <label for="fullname">Fullname:</label> 
+      <input type="text" id="fullname" required placeholder="maryam Ahmed">
+           <br></p>
+        <p>   <label for="Email">Email:</label> 
+      <input type="text" id="Email" required placeholder="ahmedmaryam97531@gmail.com"></p>     
+           <br>
+     <label for="password">password:</label> 
+      <input type="password" id="password" required placeholder="*******">
+           <br>
+          <p> <label for="DOB">Date of birth:</label> 
+      <input type ="date" id="DOB" required placeholder="dd/mm/yyyy">
+           <br></p>
+          <p> <label for="gender">Gender:</label> 
+         <input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+          </p>
+         </fieldset>
+      <p> <fieldset><legend>Course and interest </legend>
+     <p><label for="courses">Courses:</label>
+        <select id="courses" name="courses" required>
+          <option>select course</option>
+         <option>HTML </option>
+        <option>CSS </option>
+          <option>JavaScript </option>
+          </select>
+      <br>
+    </p>
+      <p>
+         <label for="intrest">interest:</label>
+      
+        <input type="checkbox" id="design" name="interests" value="design">
+<label for="design">Design</label>
+        <input type="checkbox" id="Coding" name="interests" value="Coding">
+<label for="Coding">Coding</label>
+       <input type="checkbox" id="reading" name="interests" value="reading">
+<label for="reading">reading</label>
+        <p> 
+          <label for="terms">i agree to the following terms:</label> 
+      <input type="checkboxes" id="terms" required <br>
+        </p>
+<p> 
+          <label for="messages">message:</label> 
+      <textarea id="message"></textarea>  <br>
+</p>
+      
+      </fieldset>
+    </form>
+  </body>
+  
+</html>
