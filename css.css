@@ -1,0 +1,29 @@
+body{
+    background-color: salmon;
+     font-family: "Playwrite NZ Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+       
+}
+h1,h2,h3{
+    background-color: #1758b7;
+    font-family:verdana, arial ;
+    font-size:2rem;
+    text-align: center;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: uppercase;
+}
+p{
+    background-color: rgb(23, 88, 183);
+    font-family: lucida,'Courier New';
+    font-size: 1rem;
+    font-weight: bold;
+    text-align:left;
+    letter-spacing: normal;
+    text-transform: unset;
+}
+footer{
+    background-color: black;
+}
+
